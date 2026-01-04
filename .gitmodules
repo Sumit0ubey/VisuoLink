@@ -1,0 +1,12 @@
+[submodule "Website"]
+	path = Website
+	url = https://github.com/visuolink/Website
+[submodule "API"]
+	path = API
+	url = https://github.com/visuolink/VisuolinkAPI
+[submodule "Desktop"]
+	path = Desktop
+	url = https://github.com/visuolink/DesktopApp
+[submodule "Android"]
+	path = Android
+	url = https://github.com/visuolink/AndroidApp
